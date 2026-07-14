@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Nama Aplikasi -->
+    <string name="app_name">Perpustakaan Digital</string>
+
+    <!-- Login -->
+    <string name="login">LOGIN</string>
+    <string name="username">Username</string>
+    <string name="password">Password</string>
+    <string name="hint_username">Masukkan Username</string>
+    <string name="hint_password">Masukkan Password</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard">Dashboard</string>
+    <string name="welcome">Selamat Datang</string>
+    <string name="sub_title">Kelola Data Buku Dengan Mudah</string>
+
+    <!-- Menu -->
+    <string name="menu_tambah">Tambah Buku</string>
+    <string name="menu_data">Data Buku</string>
+    <string name="menu_tentang">Tentang Aplikasi</string>
+    <string name="menu_keluar">Keluar</string>
+
+    <!-- Form Buku -->
+    <string name="form_buku">Form Data Buku</string>
+    <string name="kode_buku">Kode Buku</string>
+    <string name="judul_buku">Judul Buku</string>
+    <string name="penulis">Penulis</string>
+    <string name="tahun">Tahun Terbit</string>
+
+    <!-- Tombol -->
+    <string name="simpan">Simpan</string>
+    <string name="update">Update</string>
+    <string name="hapus">Hapus</string>
+    <string name="kembali">Kembali</string>
+
+    <!-- Data Buku -->
+    <string name="cari_buku">Cari Buku...</string>
+
+    <!-- Tentang -->
+    <string name="tentang">Tentang Aplikasi</string>
+    <string name="versi">Versi 1.0</string>
+
+    <!-- Dialog -->
+    <string name="konfirmasi">Konfirmasi</string>
+    <string name="ya">Ya</string>
+    <string name="tidak">Tidak</string>
+
+</resources>
